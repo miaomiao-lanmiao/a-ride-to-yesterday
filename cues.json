@@ -1,0 +1,72 @@
+[
+  {
+    "start": 7,
+    "stop": 60,
+    "cn": "师傅，能送我回昨天吗？",
+    "en": "Can you take me to yesterday?",
+    "cps": 13.2
+  },
+  {
+    "start": 72,
+    "stop": 101,
+    "cn": "昨天几点？",
+    "en": "What time yesterday?",
+    "cps": 16.5
+  },
+  {
+    "start": 107,
+    "stop": 139,
+    "cn": "六点零三分。",
+    "en": "Six oh three.",
+    "cps": 9.7
+  },
+  {
+    "start": 145,
+    "stop": 178,
+    "cn": "再早三秒。",
+    "en": "Three seconds earlier.",
+    "cps": 16.4
+  },
+  {
+    "start": 185,
+    "stop": 242,
+    "cn": "那通电话，我没来得及接。",
+    "en": "I couldn’t pick up in time.",
+    "cps": 11.4
+  },
+  {
+    "start": 292,
+    "stop": 312,
+    "cn": "到了。",
+    "en": "Here we are.",
+    "cps": 14.6
+  },
+  {
+    "start": 372,
+    "stop": 402,
+    "cn": "喂，爸？",
+    "en": "Dad?",
+    "cps": 3.2
+  },
+  {
+    "start": 414,
+    "stop": 471,
+    "cn": "哎，今天回家吃饭吗？",
+    "en": "Hey. Coming home for dinner?",
+    "cps": 11.7
+  },
+  {
+    "start": 481,
+    "stop": 499,
+    "cn": "回。",
+    "en": "Yeah.",
+    "cps": 6.4
+  },
+  {
+    "start": 502,
+    "stop": 539,
+    "cn": "给我留碗筷。",
+    "en": "Set a place for me.",
+    "cps": 12.3
+  }
+]
